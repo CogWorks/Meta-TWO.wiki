@@ -1,5 +1,6 @@
-+ Install Node.js 
-+ Clone archive (github.com/CogWorks/Meta-TWO)
++ Install Node.js (https://nodejs.org/en/download/)
++ Clone archive, in terminal type: 
+    `git clone github.com/CogWorks/Meta-TWO`
 + change terminal directory to installation directory (using the `cd` command)
 + once in the directory, type:
 
